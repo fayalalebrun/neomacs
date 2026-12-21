@@ -438,6 +438,8 @@ mod time_date_semantics;
 mod timer_list_comprehensive;
 mod transpose_command_semantics;
 mod treesit_line_column_parity;
+mod treesit_load_error_parity;
+mod treesit_symbol_error_parity;
 mod trigonometry;
 mod trigonometry_advanced;
 mod truncate_string_to_width_semantics;
