@@ -18,6 +18,7 @@ mod quote_patterns;
 mod replace_advanced;
 mod replace_comprehensive;
 mod replace_match_strict_edge_semantics;
+mod search_spaces_regexp;
 mod unicode_case_fold_paths;
 
 #[cfg(test)]
